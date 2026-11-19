@@ -1,3 +1,5 @@
+## AI Provider DeepSeek
+
 Use DeepSeek models for writing, chat, and reasoning in Backdrop. Compatible models can also call tools supplied by an AI feature.
 
 ## Set up Backdrop
